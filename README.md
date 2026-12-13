@@ -117,3 +117,4 @@ Insert the disc, choose File > Import, and point Horos at the DICOM folder on th
 Horos is a project built on the OsiriX open-source codebase. macOS, Windows, and all other product names are trademarks of their respective owners. Clinical use requires appropriate institutional review and compliance with local medical imaging regulations.
 
 <!-- m:a7f9803134 -->
+
